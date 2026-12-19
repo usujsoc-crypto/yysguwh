@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#064b32">
+<title>بوابة المساعدات المجتمعية</title>
+<style>
+:root{--green:#064b32;--deep:#03291e;--gold:#e9bd35;--mint:#16a36a;--paper:#f2f6f2}
+*{box-sizing:border-box}body{margin:0;background:var(--deep);color:#fff;font-family:Tahoma,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#075536;border-bottom:1px solid #b99b35;display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{background:#fff;color:#075536;border-radius:16px;padding:12px 16px;font-weight:bold;font-size:18px}
+.menu{border:1px solid var(--gold);background:transparent;color:var(--gold);border-radius:50%;width:48px;height:48px;font-size:24px}
+main{max-width:760px;margin:auto;padding:22px 18px 60px}
+.hero{border:1px solid #a98d31;border-radius:30px;padding:34px 22px;text-align:center;background:linear-gradient(135deg,rgba(0,0,0,.58),rgba(0,55,36,.78)),radial-gradient(circle at 20% 20%,#347657,#092d21);box-shadow:inset 0 0 35px #0005}
+.hero .mark{font-size:42px;color:var(--gold)}h1{font-size:clamp(27px,6vw,40px);line-height:1.6;color:var(--gold);margin:12px 0}
+.hero p{font-size:18px;line-height:1.8;color:#e8eee9}
+.notice{margin:20px 0;padding:16px 18px;background:#fff6df;color:#473d20;border-right:5px solid var(--gold);border-radius:12px;line-height:1.9}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
+.action{display:block;text-align:center;text-decoration:none;color:white;background:linear-gradient(#16a66c,#087345);border:1px solid #65c89b;border-radius:45px;padding:19px 10px;font-weight:bold;font-size:17px;box-shadow:0 5px 14px #0003}
+.card{background:#fff;color:#17382c;border-radius:24px;overflow:hidden;margin:18px 0}
+.card .inside{padding:22px}
+.card h2{margin:0 0 12px;color:#075536;font-size:25px}
+.card p{line-height:1.9;color:#42554b}
+.project{height:150px;background:linear-gradient(120deg,#b9d6c4,#e5e8d8);display:flex;align-items:center;justify-content:center;color:#205b3f;font-size:52px}
+label{display:block;font-weight:bold;margin:16px 0 8px}
+input,select,textarea{width:100%;padding:15px;border:1px solid #bdc9c1;border-radius:12px;font:inherit;background:#fff;color:#18372a}
+textarea{min-height:100px;resize:vertical}
+button.submit{margin-top:18px;width:100%;border:0;border-radius:30px;background:#0b8655;color:#fff;padding:16px;font:inherit;font-weight:bold}
+.small{font-size:13px;color:#68796f;line-height:1.8}
+footer{text-align:center;padding:25px 12px;color:#d2dfd6;border-top:1px solid #52705e;line-height:1.9}
+#preview{display:none;margin-top:14px;padding:14px;background:#e8f6ed;border-radius:12px;color:#16452e;line-height:1.8}
+@media(max-width:520px){.actions{grid-template-columns:1fr 1fr}.action{font-size:15px;padding:16px 6px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">بوابة المساعدات المجتمعية</div>
+ <button class="menu" aria-label="القائمة" onclick="document.getElementById('links').scrollIntoView({behavior:'smooth'})">☰</button>
+</header>
+<main>
+ <section class="hero">
+  <div class="mark">✦</div>
+  <h1>بوابة المساعدات المجتمعية</h1>
+  <p>منصة مستقلة للتعريف ببرامج الدعم ومعلومات التواصل</p>
+ </section>
+ <div class="notice"><strong>تنبيه مهم:</strong> هذا موقع مستقل وغير تابع لمؤسسة الوليد للإنسانية أو أي جهة حكومية أو خيرية. لا تدخل أرقام الهوية أو بيانات الحسابات البنكية أو كلمات المرور. النموذج أدناه للمعاينة فقط ولا يرسل طلباً حقيقياً.</div>
+ <nav class="actions" id="links">
+  <a class="action" href="#apply">تقديم طلب تجريبي</a>
+  <a class="action" href="#track">تتبع معاملة تجريبية</a>
+  <a class="action" href="#projects">استعراض البرامج</a>
+  <a class="action" href="#contact">التواصل</a>
+ </nav>
+ <section class="card" id="projects">
+  <div class="project">⌂</div>
+  <div class="inside"><h2>برامج الدعم المجتمعي</h2><p>مساحة تعريفية لعرض المبادرات والبرامج. أضف هنا معلومات البرامج التي تملك حق نشرها والتحقق منها.</p></div>
+ </section>
+ <section class="card" id="apply">
+  <div class="inside">
+   <h2>نموذج طلب مساعدة — معاينة فقط</h2>
+   <p>يمكنك تجربة شكل النموذج. لا تستخدم بياناتك الحقيقية؛ المعلومات لا تُرسل ولا تُحفظ.</p>
+   <form id="demoForm">
+    <label for="name">الاسم التجريبي</label><input id="name" placeholder="اكتب اسماً غير حقيقي" autocomplete="off">
+    <label for="phone">رقم تواصل تجريبي</label><input id="phone" placeholder="مثال: 000000000" inputmode="tel" autocomplete="off">
+    <label for="kind">نوع المساعدة</label><select id="kind"><option>اختر نوعاً تجريبياً</option><option>مساعدة سكنية</option><option>مساعدة تعليمية</option><option>مساعدة عامة</option></select>
+    <label for="details">ملاحظات غير شخصية</label><textarea id="details" placeholder="لا تكتب معلومات حساسة"></textarea>
+    <button class="submit" type="submit">معاينة الطلب التجريبي</button>
+    <div id="preview" role="status"></div>
+   </form>
+  </div>
+ </section>
+ <section class="card" id="track"><div class="inside"><h2>تتبع معاملة تجريبية</h2><p>ميزة التتبع غير مفعّلة في هذه النسخة. يلزم نظام خلفي آمن ومصرّح به قبل استقبال أو متابعة أي طلبات فعلية.</p></div></section>
+ <section class="card" id="contact"><div class="inside"><h2>التواصل</h2><p>رقم التواصل المضاف: <bdi dir="ltr">+963941394702</bdi></p><p class="small">تأكد من ملكية الرقم وموافقتك على نشره قبل مشاركة الموقع علناً.</p></div></section>
+</main>
+<footer>بوابة مستقلة تجريبية — ليست جهة مانحة ولا تمثل أي مؤسسة أخرى.<br>لا تُرسل هذه الصفحة طلبات مساعدة فعلية.</footer>
+<script>
+document.getElementById('demoForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const box=document.getElementById('preview');
+ box.style.display='block';
+ box.textContent='هذه معاينة شكلية فقط. لم يتم إرسال أو حفظ أي بيانات.';
+});
+</script>
+</body></html>
